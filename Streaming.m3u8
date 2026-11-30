@@ -1,0 +1,241 @@
+#EXTM3U
+#EXTINF:42 group-title="NICARAGUA",CANAL 10
+https://d3ipg70a550hmx.cloudfront.net/0_2/index.m3u8
+
+#EXTINF:24 group-title="NICARAGUA",TN8
+https://streamingcws30.com/tn8/videotn8/playlist.m3u8
+
+#EXTINF:11 group-title="NICARAGUA",Canal 12
+http://45.228.234.9:8000/play/a06s/index.m3u8
+
+#EXTINF:24 group-title="NICARAGUA",WTV
+https://cloudvideo.servers10.com:8081/8130/tracks-v1a1/mono.m3u8
+
+#EXTINF:24 group-title="Music",MegaBox
+https://hdbox.chunklistv.com/live?stream=megabox
+
+#EXTINF:30 group-title="Music",TV ONE
+https://hdbox.chunklistv.com/live?stream=tvone
+
+
+
+#EXTINF:30 group-title="Music",La Top 102.9
+https://59d39900ebfb8.streamlock.net/top102/top102/chunklist_w1215473164.m3u8
+
+#EXTINF:25 group-title="Music",La Top 107.7
+https://59d39900ebfb8.streamlock.net/top107/top107/chunklist_w1102319195.m3u8
+
+#EXTINF:30 group-title="Music",Ideal FM 104.7
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+
+#EXTINF:24 group-title="HONDURAS",TeleMas
+https://s.emisoras.tv:8081/telemas/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:24 group-title="HONDURAS",TVCentro HD
+https://cloud2.streaminglivehd.com:1936/8032/8032/chunklist_w374244883.m3u8
+
+
+#EXTINF:80 group-title="Music",88STEREO
+https://s1.tvdatta.com:3972/live/88stereolive.m3u8
+
+#EXTINF:41 group-title="Music",IQ CHANNEL
+https://rtmp.info/iqtv/envivo/playlist.m3u8?hls_ctx=22w6047v
+
+#EXTINF:200 group-title="Music",LaPotente
+https://latamvdo.com:3626/hybrid/play.m3u8
+
+#EXTINF:30 group-title="COSTA RICA",Nicoya TV
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/chunklist_w356718891.m3u8
+
+#EXTINF:30 group-title="COSTA RICA",TICAVISION
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/chunklist_w944160322.m3u8
+
+#EXTINF:29 group-title="Music",URBANO TV
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w66326801.m3u8
+
+#EXTINF:30 group-title="Music",VM LATINO
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/chunklist_w1931294540.m3u8
+
+#EXTINF:24 group-title="COSTA RICA",ZURQUI TV
+https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
+
+#EXTINF:80 group-title="COSTA RICA",TeleSUR
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
+
+#EXTINF:30 group-title="Music",Vintage Music
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/chunklist_w1109483405.m3u8
+
+#EXTINF:95 group-title="COSTA RICA",TeleMAS
+https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
+
+#EXTINF:95 group-title="COSTA RICA",CostaRica Channel
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+
+#EXTINF:95 group-title="Music",BestClasicosTV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+
+#EXTINF:80 group-title="Music",VideoTour Channel
+https://59ef525c24caa.streamlock.net/videotour/videotour/chunklist_w374678982.m3u8
+
+#EXTINF:80 group-title="COSTA RICA",Colosal TV
+https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/chunklist_w597565709.m3u8
+
+
+
+#EXTINF:30 group-title="VENEZUELA",ConexionTV
+https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+
+#EXTINF:30 group-title="VENEZUELA",Globovision
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/chunklist_w1108819162.m3u8
+
+#EXTINF:30 group-title="VENEZUELA",TVS
+https://vcp10.myplaytv.com/tvs/tvs/chunklist_w1724805717.m3u8
+
+#EXTINF:30 group-title="VENEZUELA",Venevision Internacional
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3/1660000.m3u8
+
+
+
+#EXTINF:23 group-title="PANAMA",Dreiko TV
+https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
+
+#EXTINF:56 group-title="Music",Mas23
+https://movil.ejeserver.com/live/mas23tv.m3u8
+
+
+#EXTINF:60 group-title="MX",El Chavo TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:24 group-title="MX",Las Estrellas LA
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/tracks-v1a1/mono.ts.m3u8
+
+
+
+#EXTINF:20 group-title="USA",Cinemax
+https://streaming.onnethn.com/CINEMAX/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:60 group-title="USA",CNN Esp
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist720p.m3u8
+
+#EXTINF:60 group-title="USA",Discovery Turbo
+https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist720p.m3u8
+
+#EXTINF:60 group-title="Sport",F1 TV
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist720p.m3u8
+
+#EXTINF:89 group-title="USA",Galavision East
+https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast-audio_eng=128000-video=4000000.m3u8
+
+#EXTINF:83 group-title="USA",Galavision West
+https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8
+
+#EXTINF:24 group-title="USA",HBO
+https://streaming.onnethn.com/HBO/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:24 group-title="Music",HTV
+https://streaming.onnethn.com/HTV/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:59 group-title="USA",Love Nature
+https://amg01515-amg01515c17-vizio-us-10418.playouts.now.amagi.tv/720p-spa/index.m3u8
+
+#EXTINF:54 group-title="Sport",MotoGP
+https://d1kqz1q7knpsue.cloudfront.net/720p-vtt/index.m3u8
+
+#EXTINF:54 group-title="USA",N+ Univision
+https://linear-254.frequency.stream/mt/vizio/254/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:114 group-title="USA",Telemundo Ahora
+https://pb-21qh1uz4mmkrs.akamaized.net/master_3.m3u8
+
+#EXTINF:60 group-title="By History",MayDay Air Disaster
+https://linear-475.frequency.stream/dist/glewedtv/475/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:60 group-title="USA",Sony Movies
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+#EXTINF:60 group-title="USA",Speed Vision
+https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:120 group-title="USA",Telemundo Accion
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_3.m3u8
+
+#EXTINF:54 group-title="By History",TheOldHouseMakers Channel
+https://d1v8bveimipl8w.cloudfront.net/720p-vtt/index.m3u8
+
+#EXTINF:23 group-title="USA",ToonCast
+https://streaming.onnethn.com/TOONCAST/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:60 group-title="USA",TopRanking
+https://amg02359-amg02359c1-vizio-us-9209.playouts.now.amagi.tv/playlistR720P.m3u8
+
+#EXTINF:48 group-title="By History",Torque by History
+https://pb-57ztemps4qd39.akamaized.net/v1/aenetworks_torque_1/samsungheadend_us/V00000004/0/HLS/playlist_3000k_20261013T134345.m3u8
+
+#EXTINF:60 group-title="USA",Transformers
+https://amg00461-eone-amg00461c1-vizio-us-5752.playouts.now.amagi.tv/playlist_fc18f0fd_b87349fa.m3u8
+
+#EXTINF:89 group-title="USA",TUDN
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn-audio_eng=128000-video=4000000.m3u8
+
+#EXTINF:83 group-title="USA",Univision East
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast-audio_eng=128000-video=4000000.m3u8
+
+#EXTINF:83 group-title="USA",Univision West
+https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest-audio_eng=128000-video=4000000.m3u8
+
+#EXTINF:60 group-title="Music",VEVO Latino
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist1280x720p.m3u8
+
+#EXTINF:12 group-title="USA",Vision Latino NetWork
+https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/source/index.m3u8
+
+#EXTINF:20 group-title="USA",AMC
+https://streaming.onnethn.com/AMC/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:60 group-title="USA",Aqui y Ahora
+https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:54 group-title="USA",AX Men
+https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/V00000004/0/HLS/playlist_3000k_20261013T134344.m3u8
+
+#EXTINF:22 group-title="USA",AXN
+https://streaming.onnethn.com/AXN_HD/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:22 group-title="USA",Cinemax
+https://streaming.onnethn.com/CINEMAX/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:24 group-title="USA",HBO
+https://streaming.onnethn.com/HBO/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:54 group-title="By History",Highway Thru Hell
+https://amg00627-amg00627c15-vizio-us-9290.playouts.now.amagi.tv/720p/index.m3u8
+
+#EXTINF:54 group-title="By History",IceRoadTruckers
+https://d27c7ivrw07fxl.cloudfront.net/v1/aenetworks_iceroadtruckers_1/samsungheadend_us/V00000003/0/HLS/playlist_3000k_20261013T134350.m3u8
+
+#EXTINF:50 group-title="USA",MaxCine
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:50 group-title="USA",MaxCine2
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:50 group-title="USA",MaxCineFamily
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:120 group-title="USA",MaxCineKids
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:60 group-title="USA",N Univision
+https://linear-254.frequency.stream/mt/vizio/254/hls/master/playlist_1280x720.m3u8
+
+#EXTINF:120 group-title="USA",TelemundoAhora
+https://pb-21qh1uz4mmkrs.akamaized.net/master_3.m3u8
+
+#EXTINF:120 group-title="USA",TelemundoRomance
+https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master_3.m3u8
+
+#EXTINF:36 group-title="USA",TodoCine
+https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist_4.m3u8
+
+#EXTINF:83 group-title="USA",Unimas
+https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut-audio_eng=128000-video=4000000.m3u8
