@@ -165,11 +165,11 @@ https://stream.zeno.fm/hr72tfha6zhvv
 
 #EXTINF:-1,W 107.3
 #EXTVLCOPT:network-caching=1500
-https://stream4.305stream.com:9146/stream/1/
+https://sonicpanel.us/8138/stream
 
 #EXTINF:-1,88 Stereo 88.7
 #EXTVLCOPT:network-caching=1500
-https://sonicpanel.us/8138/stream
+https://stream4.305stream.com:9146/stream/1/
 
 #EXTINF:-1,Radio IQ 105.5
 #EXTVLCOPT:network-caching=1500
