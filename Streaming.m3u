@@ -109,6 +109,45 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="MX",Las Estrellas LA
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="MX",STAR Channel
+http://181.224.255.210:8001/play/a0qv/index.m3u8?hls
+
+#EXTINF:-1 group-title="MX",FX
+http://45.186.106.207:8000/play/a00y/index.m3u8
+
+#EXTINF:-1 group-title="MX",Univision
+http://186.148.196.100:8000/play/a01p
+
+#EXTINF:-1 group-title="MX",Telemundo Internacional
+http://181.119.177.253:8000/play/a0dh/index.m3u8
+
+#EXTINF:-1 group-title="MX",El Chavo TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+#EXTINF:-1 group-title="MX",Chespirito TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
+
+#EXTINF:-1 group-title="MX",Telemundo USA
+http://45.5.117.188:8000/play/a077/index.m3u8
+
+#EXTINF:-1 group-title="MX",A&E HD
+http://181.78.8.199:8000/play/a0k0/index.m3u8
+
+#EXTINF:-1 group-title="MX",Discovery Channel
+http://181.78.211.244:8000/play/a08i/index.m3u8
+
+#EXTINF:-1 group-title="MX",TUDN 
+http://181.119.177.253:8000/play/a0ds/index.m3u8
+
+#EXTINF:-1 group-title="Sport",ESPN Premium HD
+http://181.119.84.106:8000/play/a0qw/index.m3u8
+
+#EXTINF:-1 group-title="Sport",ESPN2
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+
+
+#EXTINF:-1 group-title="GUATEMALA",GUATEVISION
+https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 
 
 #EXTINF:-1 group-title="USA",Cinemax
