@@ -1,0 +1,176 @@
+#EXTM3U
+
+#EXTINF:-1,Fiesta Latina 89.1 FM
+#EXTVLCOPT:network-caching=1500
+https://radios.solumedia.com/6596/stream
+
+#EXTINF:-1,La Estacion 89.9
+#EXTVLCOPT:network-caching=1500
+https://d28i442dgnsnnx.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,La Marka 90.9
+#EXTVLCOPT:network-caching=1500
+https://d1jfdaee05ta4a.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,La Buenisima 93.1
+#EXTVLCOPT:network-caching=1500
+https://dtr299ijt6yrm.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Alfa 93.5
+#EXTVLCOPT:network-caching=1500
+https://dgyyegy5ata87.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,La Pachanguera 95.1
+#EXTVLCOPT:network-caching=1500
+https://d3v22grjeg2g0j.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Amante 96.3
+#EXTVLCOPT:network-caching=1500
+https://d3eli3w34aj2ph.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,La Picosa 97.9
+#EXTVLCOPT:network-caching=1500
+https://dqnef9nlpqriv.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Suprema 106.3
+#EXTVLCOPT:network-caching=1500
+https://d5cc3wxa9zopc.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Romantica 98.7
+#EXTVLCOPT:network-caching=1500
+https://d10h0sq03diabc.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Joya FM 103.9
+#EXTVLCOPT:network-caching=1500
+https://d32qw93y51p86s.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,Lite FM 107.1
+#EXTVLCOPT:network-caching=1500
+https://dsw0m2bxl544m.cloudfront.net/0/index.m3u8
+
+#EXTINF:-1,La Nueva Radio Ya 99.1
+#EXTVLCOPT:network-caching=1500
+https://nuevaya.com.ni/radio.mp3
+
+#EXTINF:-1,La Sandino 107.5
+#EXTVLCOPT:network-caching=1500
+http://streaming.lasandino.com.ni:8020/lasandino.mp3
+
+#EXTINF:-1,Radio Hit 107.4
+#EXTVLCOPT:network-caching=1500
+https://centova.playerfullhd.com/proxy/riixnnfl/stream
+
+#EXTINF:-1,La Tuani 100.3
+#EXTVLCOPT:network-caching=1500
+https://server.multimediamb.com/9300/stream
+
+
+
+
+#EXTINF:-1,Viva FM 98.3
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/78a5h5mfgg8uv
+
+#EXTINF:-1,La Tigre 93.9
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/muckqtmpfvatv
+
+#EXTINF:-1,Futura 91.3
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/iwmolyow6tivv
+
+#EXTINF:-1,Mi Preferida 105.1
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/mu57hw1nxchvv
+
+#EXTINF:-1,Stereo Mia 97.1
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/tfhbx1hctg8uv
+
+#EXTINF:-1,Clasica 101.9
+#EXTVLCOPT:network-caching=1500
+https://stream-283.surfernetwork.com/ilzuypllpo7vv
+
+#EXTINF:-1,Yes 90.1
+#EXTVLCOPT:network-caching=1500
+https://stream-283.surfernetwork.com/dr0ew345em0uv
+
+#EXTINF:-1,Radio Masaya Hit
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/o2pxgthjryktv
+
+#EXTINF:-1,LO +90
+#EXTVLCOPT:network-caching=1500
+https://app0103.sonicpanelradio.com/8282/stream
+
+#EXTINF:-1,Ibiza Live Radio
+#EXTVLCOPT:network-caching=1500
+https://uksoutha.streaming.broadcast.radio/ibiza-live-radio
+
+#EXTINF:-1,24 House Radio
+#EXTVLCOPT:network-caching=1500
+https://strw3.openstream.co/1487
+
+#EXTINF:-1,Love the 90s Radio
+#EXTVLCOPT:network-caching=1500
+https://stream-177.zeno.fm/zd18vf9v438uv
+
+#EXTINF:-1,90s Dance
+#EXTVLCOPT:network-caching=1500
+https://das-edge34-sa20-181fm-dal03.cdnstream.com/181-90sdance_128k.mp3
+
+#EXTINF:-1,Star 90s
+#EXTVLCOPT:network-caching=1500
+https://das-edge34-sa20-181fm-dal03.cdnstream.com/181-star90s_128k.mp3
+
+#EXTINF:-1,Lite 80s
+#EXTVLCOPT:network-caching=1500
+https://listen.181fm.com/181-lite80s_128k.mp3
+
+#EXTINF:-1,Awesome 80s
+#EXTVLCOPT:network-caching=1500
+https://listen.181fm.com/181-awesome80s_128k.mp3
+
+#EXTINF:-1,RnB 80s
+#EXTVLCOPT:network-caching=1500
+https://ais-edge79-181fm-dal03.cdnstream.com/181-80srnb_128k.mp3
+
+#EXTINF:-1,TechnoClub
+#EXTVLCOPT:network-caching=1500
+https://das-edge34-sa20-181fm-dal03.cdnstream.com/181-technoclub_128k.mp3
+
+#EXTINF:-1,Classic Hits
+#EXTVLCOPT:network-caching=1500
+https://das-edge34-sa20-181fm-dal03.cdnstream.com/181-greatoldies_128k.mp3
+
+#EXTINF:-1,Clasica Nicaragua
+#EXTVLCOPT:network-caching=1500
+https://stream-157.zeno.fm/3dsfqnhmns8uv
+
+#EXTINF:-1,Super Hits Nicaragua
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/bcmzazt2ahruv
+
+#EXTINF:-1,Joya FM 95.3
+#EXTVLCOPT:network-caching=1500
+https://stream.radiosgrupovtv.com/radio_Joya
+
+#EXTINF:-1,Super100 100.1
+#EXTVLCOPT:network-caching=1500
+https://27403.live.streamtheworld.com/SUPER100.mp3
+
+#EXTINF:-1,Estereo Mil
+#EXTVLCOPT:network-caching=1500
+https://stream.zeno.fm/hr72tfha6zhvv
+
+#EXTINF:-1,W 107.3
+#EXTVLCOPT:network-caching=1500
+https://stream4.305stream.com:9146/stream/1/
+
+#EXTINF:-1,88 Stereo 88.7
+#EXTVLCOPT:network-caching=1500
+https://sonicpanel.us/8138/stream
+
+#EXTINF:-1,Radio IQ 105.5
+#EXTVLCOPT:network-caching=1500
+https://centova.hostingtico.com:7002/stream
