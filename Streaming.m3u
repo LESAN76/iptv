@@ -102,7 +102,6 @@ https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Music",Mas23
 https://movil.ejeserver.com/live/mas23tv.m3u8
 
-
 #EXTINF:-1 group-title="MX",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
 
@@ -120,9 +119,6 @@ http://186.148.196.100:8000/play/a01p
 
 #EXTINF:-1 group-title="MX",Telemundo Internacional
 http://181.119.177.253:8000/play/a0dh/index.m3u8
-
-#EXTINF:-1 group-title="MX",El Chavo TV
-https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 
 #EXTINF:-1 group-title="MX",Chespirito TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
@@ -148,6 +144,7 @@ http://190.61.101.11:7050/play/a05c/index.m3u8?hls
 
 #EXTINF:-1 group-title="GUATEMALA",GUATEVISION
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
+
 
 
 #EXTINF:-1 group-title="USA",Cinemax
@@ -240,11 +237,6 @@ https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/V0
 #EXTINF:-1 group-title="USA",AXN
 https://streaming.onnethn.com/AXN_HD/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="USA",Cinemax
-https://streaming.onnethn.com/CINEMAX/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="USA",HBO
-https://streaming.onnethn.com/HBO/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="By History",Highway Thru Hell
 https://amg00627-amg00627c15-vizio-us-9290.playouts.now.amagi.tv/720p/index.m3u8
