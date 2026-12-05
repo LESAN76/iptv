@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="NICARAGUA",CANAL 10
+https://d3ipg70a550hmx.cloudfront.net/0_2/index.m3u8
+#EXTINF:-1 group-title="Music",MegaBox
+https://hdbox.chunklistv.com/live?stream=megabox
