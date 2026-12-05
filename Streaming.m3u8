@@ -270,3 +270,124 @@ https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playl
 
 #EXTINF:-1 group-title="USA",Unimas
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut-audio_eng=128000-video=4000000.m3u8
+
+
+
+
+
+#EXTINF:-1 group-title="Cultura",Love Nature
+https://amg00276-amg00276c5-vizio-us-4059.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Cultura",Nature Moments
+https://amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv/playlist/amg00090-blueantllc-naturemomentsuhd-vizious/playlist.m3u8
+
+#EXTINF:-1 group-title="By History",Military
+https://amg00276-amg00276c5-vizio-us-4059.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento",N+ Univision 24/7
+https://linear-254.frequency.stream/mt/vizio/254/hls/master/playlist.m3u8
+
+#EXTINF:-1 group-title="Cultura",Real Wild
+https://lds-realwild-vizio.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Sport",Red Bull TV
+https://freqsyndlin.redbull.com/644/vizio/hls/master/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",Vevo 80's
+https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8
+
+
+#EXTINF:-1 group-title="Music",Vevo 90's
+https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8
+
+#EXTINF:-1 group-title="Sport",X Games TV
+https://linear-916.frequency.stream/mt/vizio/916/hls/master/playlist.m3u8
+
+
+#EXTINF:-1 group-title="Entretenimiento",America's Got Talent
+https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
+
+#EXTINF:-1 group-title="Cultura",Danger TV
+https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 group-title="Cultura",Documentary+
+https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 group-title="Peliculas",Cinecanal
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+
+
+#EXTINF:-1 group-title="Entretenimiento",Distrito Comedia
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+
+#EXTINF:-1 group-title="Peliculas",Golden
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
+
+#EXTINF:-1 group-title="Peliculas",HBO2
+http://45.171.64.30:6060/play/a00i/index.m3u8
+
+#EXTINF:-1 group-title="Peliculas",HBO Family
+http://45.171.64.30:6060/play/a00k/index.m3u8
+
+#EXTINF:-1 group-title="Peliculas",HBO
+https://streaming.onnethn.com/HBO/playlist.m3u8
+
+#EXTINF:-1 group-title="Peliculas",HBO Extreme
+http://45.171.64.30:6060/play/a00i/index.m3u8
+
+#EXTINF:-1 group-title="Musica",Mi Musica Reggaeton
+http://181.78.12.119:16123/play/ch53/index.m3u8
+
+#EXTINF:-1 group-title="Musica",Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8
+
+#EXTINF:-1 group-title="Musica",Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8
+
+#EXTINF:-1 group-title="Cultura",NatGeo HD
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+
+#EXTINF:-1 group-title="Cultura",RetroMusica TV
+https://vdochile.com:3864/stream/play.m3u8
+
+#EXTINF:-1 group-title="Peliculas",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+
+#EXTINF:-1 group-title="Musica",Stingray Everything 80's
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 group-title="Musica",Stingray Remember the 80's
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
+
+#EXTINF:-1 group-title="Musica",Stingray Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 group-title="Musica",Stingray Today's Latin Pop
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 group-title="Peliculas",TNT Latin America
+http://45.171.64.30:6060/play/a03i/index.m3u8
+
+#EXTINF:-1 group-title="Musica",Total Music 80's
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Musica",Total Music 00's
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Peliculas",Universal TV
+http://15.204.246.24:8080/UniversalHD/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento",Univision East
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento",Univision West
+https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento",Ve Plus
+http://186.148.196.100:8000/play/a01d
+
+#EXTINF:-1 group-title="Entretenimiento",Venevision
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+
+#EXTINF:-1 group-title="Music",VM LATINO
+http://45.163.139.42:8000/play/a03d/index.m3u8
